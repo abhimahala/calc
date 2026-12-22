@@ -1,6 +1,10 @@
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
-sum = a + b
+addition = a + b
+subtraction = a - b
 
-print("Addition =", sum)
+print("Addition =", addition)
+print("Subtraction =", subtraction)
+
+

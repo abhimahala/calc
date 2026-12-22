@@ -4,3 +4,5 @@ b = int(input("Enter second number: "))
 sum = a + b
 
 print("Addition =", sum)
+multiplication = a * b
+print("Multiplication =" , multiplication)
